@@ -1,0 +1,12 @@
+streamlit
+transformers
+torch
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+slack-sdk
+langchain
+langchain-groq
+langgraph
+pandas

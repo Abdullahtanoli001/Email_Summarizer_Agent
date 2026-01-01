@@ -1,0 +1,83 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ===============================
+# Virtual Environments
+# ===============================
+.venv/
+venv/
+env/
+
+# ===============================
+# Environment Variables & Secrets
+# ===============================
+.env
+.env.*
+credentials.json
+token.pkl
+
+# ===============================
+# HuggingFace / Transformers Cache
+# ===============================
+huggingface_cache/
+D:/huggingface_cache/
+.cache/
+hf_cache/
+
+# ===============================
+# Torch Cache
+# ===============================
+torch_cache/
+D:/torch_cache/
+
+# ===============================
+# Streamlit
+# ===============================
+.streamlit/secrets.toml
+
+# ===============================
+# Logs & Temp Files
+# ===============================
+*.log
+*.tmp
+*.bak
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# Frontend / Local Servers
+# ===============================
+node_modules/
+npm-debug.log*
+
+# ===============================
+# Jupyter / Misc
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Security (Just in case)
+# ===============================
+*.key
+*.pem
